@@ -12,9 +12,10 @@ Home page (new, top, sale products; login?)
 ---
 As a design, we will take inspiration from Olios template - https://symu.co/freebies/do/getFreebie/r7n5y1q3tqrsx054/
 
-Font: Karbon
+Font:  
+Karbon
 
-Colors: 
-#AFBA1A - green (MAIN)
+Colors:  
+#AFBA1A - green (MAIN)  
 #D0004C - red (SECONDARY)
 

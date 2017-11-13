@@ -10,5 +10,5 @@ Check branch - __01-ReactNet-tutorial-example__
 To be able to use React server-side rendering - additionally install React.AspNet NuGet package. 
 Check branch - __02-ReactNet-tutorial-example-serverside-rendering__
 
-To test client- or server-side rendering is working now - turn off javascript in your browser. 
+To test server-side rendering is working now - turn off javascript in your browser. 
 In case of client-side rendering markup will not contain all HTML (no React components HTML).
